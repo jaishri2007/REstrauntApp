@@ -1,0 +1,24 @@
+{% extends "bistro/base.html" %}
+
+{% block title %}Administration | Saffron &amp; Sprout Bistro{% endblock %}
+
+{% block content %}
+<section class="page-heading">
+    <p class="eyebrow">The people behind the table</p>
+    <h1>Meet Our Team</h1>
+    <p>Meet the team that makes every visit welcoming and memorable.</p>
+</section>
+
+<section class="team-grid">
+    {% for person in team %}
+    <article class="team-card">
+        <img src="https://images.unsplash.com/{{ person.image }}?auto=format&fit=crop&w=700&h=700&q=85"
+             alt="Portrait of {{ person.name }}">
+        <div class="card-content">
+            <h2>{{ person.name }}</h2>
+            <p class="team-role">{{ person.role }}</p>
+        </div>
+    </article>
+    {% endfor %}
+</section>
+{% endblock %}

@@ -1,0 +1,46 @@
+{% extends "bistro/base.html" %}
+
+{% block title %}Home | Saffron &amp; Sprout Bistro{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <div class="hero-text">
+        <p class="eyebrow">Fresh from our kitchen</p>
+        <h1>Good food.<br>Good company.</h1>
+        <p>Seasonal ingredients, thoughtful cooking, and a warm welcome at every table.</p>
+        <a class="button" href="{% url 'menu' %}">Explore our menu →</a>
+    </div>
+</section>
+
+<section class="feature-grid">
+    <article class="feature-card">
+        <p class="eyebrow">Made with care</p>
+        <h2>Our New Menu</h2>
+        <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=900&q=85"
+             alt="Fresh pasta with herbs">
+        <p>Discover colorful plates prepared fresh with seasonal ingredients.</p>
+        <a href="{% url 'menu' %}">See our menu →</a>
+    </article>
+
+    <article class="feature-card">
+        <p class="eyebrow">Gather around</p>
+        <h2>Visit Us</h2>
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=85"
+             alt="A restaurant table set for dinner">
+        <p>Make your next meal together a little more special. We would love to welcome you.</p>
+        <a href="{% url 'contact' %}">Contact us →</a>
+    </article>
+
+    <article class="feature-card">
+        <p class="eyebrow">Come by</p>
+        <h2>Opening Hours</h2>
+        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=900&q=85"
+             alt="Restaurant interior">
+        <ul class="hours">
+            <li><span>Monday – Friday</span><span>12 pm – 10 pm</span></li>
+            <li><span>Saturday</span><span>12 pm – 11 pm</span></li>
+            <li><span>Sunday</span><span>12 pm – 9 pm</span></li>
+        </ul>
+    </article>
+</section>
+{% endblock %}

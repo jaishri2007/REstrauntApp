@@ -1,0 +1,35 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Saffron &amp; Sprout Bistro{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'bistro/style.css' %}">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="{% url 'home' %}">
+            <span class="brand-icon">✿</span>
+            <span>SAFFRON &amp; SPROUT</span>
+        </a>
+
+        <nav class="navigation">
+            <a href="{% url 'home' %}">Home</a>
+            <a href="{% url 'menu' %}">Menu</a>
+            <a href="{% url 'administration' %}">Administration</a>
+            <a href="{% url 'contact' %}">Contact Us</a>
+        </nav>
+    </header>
+
+    <main class="page-width">
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="footer page-width">
+        <span class="footer-mark">✿</span>
+        <div class="footer-rule"></div>
+        <p>Designed and developed by <strong>[Your Name]</strong></p>
+    </footer>
+</body>
+</html>
